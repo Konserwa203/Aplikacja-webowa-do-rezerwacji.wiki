@@ -1,0 +1,1 @@
+Dokumentacja, możecie tu zostawiać informacje o projekcie.
