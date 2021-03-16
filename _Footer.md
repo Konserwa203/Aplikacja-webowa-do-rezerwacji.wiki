@@ -1,4 +1,6 @@
-
+-Aplikacja webowa do rezerwacji usług. 
+-Aplikacja zostanie stworzona przy pomocy technologii
+-Asp Net.Core
 
 Autorzy projektu:
 Tomasz Bak
