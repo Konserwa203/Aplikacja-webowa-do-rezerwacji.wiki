@@ -1,9 +1,9 @@
-* Aplikacja webowa do rezerwacji usług.
-* Aplikacja zostanie stworzona przy pomocy technologii 
+### Technologia
 * Asp Net.Core
 
 
 ***
+### Podstawowe funkcjonalności
 * Użytkownik może założyć nowe konto. (może to zrobić również przez facebook/google)  -captcha?
 *  Zalogowany użytkownik może zaoferować swoją własną usługę
 *  Zalogowany użytkownik może szukać i rejestrować usługę.
@@ -12,7 +12,7 @@
 *  Użytkownik ma dostęp i możliwość edycji usług które oferuje. (brak możliwości zmiany tych które już zostały zarezerwowane) 
 
 ***
-
+### Sprecyzowane - dodatkowe - funkcjonalności
 *  Wyszukiwanie poprzez google maps - (np rejon do 50km)
 *  Wyszukiwanie poprzez kategorie, użytkownika, lokalizacje, cenę. Ogólne filtry. 
 
@@ -20,7 +20,7 @@
 
 
 
-Autorzy projektu:
+### Autorzy projektu:
 * Tomasz Bak 
 * Mateusz Bujak 
 * Maciej Kolber 
