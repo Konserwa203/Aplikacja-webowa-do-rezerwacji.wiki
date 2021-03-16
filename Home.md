@@ -2,6 +2,7 @@
 -Aplikacja zostanie stworzona przy pomocy technologii 
 -Asp Net.Core
 
+TEsts
 
 
 
