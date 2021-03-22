@@ -23,8 +23,11 @@ Przykładowo: Pan Janusz oferuje usługę gipsowania ścian w domu, zakłada kon
 *  Implementacja captcha
 ***
 
-### TODO - UML
+### Diagramy
 ***
+Use Case Diagram
+![Use Case Diagram](https://github.com/Konserwa203/Aplikacja-webowa-do-rezerwacji/blob/main/Zasoby/use%20case%20diagram.png)
+
 
 
 ### Autorzy projektu:
