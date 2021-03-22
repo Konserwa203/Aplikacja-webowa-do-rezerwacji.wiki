@@ -23,7 +23,6 @@ Przykładowo: Pan Janusz oferuje usługę gipsowania ścian w domu, zakłada kon
 *  Implementacja captcha
 ***
 
-***
 ### TODO - UML
 ***
 
