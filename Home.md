@@ -1,11 +1,11 @@
 ### Podstawowy opis projektu
 Projekt zakłada stworzenie aplikacji webowej pozwalającej użytkownikom na oferowanie i rezerwowanie świadczonych przez nich usług.
-Przykładowo: Pan Janusz oferuje usługę gipsowania ścian w domu, zakłada konto na platformie i dodaje usługę o nazwie "Gimpowanie ścian", następnie wprowadza wolne terminy, cennik, kontakt. Pan Wojciech szukający osoby oferującej taką usługę może znaleźć go wyszukując po typie świadczonej usługi, dodatkowo może sprecyzować cenę, i lokalizację która go interesuje. Rezerwacja usługi odbywa się za pomocą kalendarza z wyznaczonymi wolnymi terminami. Bądź poprzez kontakt pomiędzy klientem i osoba oferującą usługę na przykład: telefonicznie, mailowo bądź przez system kontaktu w serwisie.
+Przykładowo: Pan Janusz oferuje usługę gipsowania ścian w domu, zakłada konto na platformie i dodaje usługę o nazwie "Gipsowanie ścian", następnie wprowadza wolne terminy, cennik, kontakt. Pan Wojciech szukający osoby oferującej taką usługę może znaleźć go wyszukując po typie świadczonej usługi, dodatkowo może sprecyzować cenę, i lokalizację która go interesuje. Rezerwacja usługi odbywa się za pomocą kalendarza z wyznaczonymi wolnymi terminami. Bądź poprzez kontakt pomiędzy klientem i osoba oferującą usługę na przykład: telefonicznie, mailowo bądź przez system kontaktu w serwisie.
 ***
 
 ### Technologia
 * Asp Net.Core 5.0
-
+* MongoDB
 ***
 ### Podstawowe funkcjonalności
 * Użytkownik może założyć nowe konto. 
