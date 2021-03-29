@@ -28,6 +28,11 @@ Przykładowo: Pan Janusz oferuje usługę gipsowania ścian w domu, zakłada kon
 ![Use Case Diagram](https://github.com/Konserwa203/Aplikacja-webowa-do-rezerwacji/blob/main/Zasoby/use%20case%20diagram.png)
 ***
 
+### Projekt strony
+**Home**
+![Home](https://github.com/Konserwa203/Aplikacja-webowa-do-rezerwacji/blob/main/Zasoby/Projekt%20strony%20-%20Home.png)
+***
+
 
 ### Autorzy projektu:
 * Tomasz Bak 
