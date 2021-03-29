@@ -26,6 +26,10 @@ Przykładowo: Pan Janusz oferuje usługę gipsowania ścian w domu, zakłada kon
 ### Diagramy
 **Use Case Diagram**
 ![Use Case Diagram](https://github.com/Konserwa203/Aplikacja-webowa-do-rezerwacji/blob/main/Zasoby/use%20case%20diagram.png)
+
+**Projekt bazy danych NoSQL**
+https://lucid.app/lucidchart/invitations/accept/0c64224b-d143-41cb-b6ea-7687fcedd490?viewport_loc=-764%2C119%2C3415%2C1780%2C0_0
+![NoSQL](https://github.com/Konserwa203/Aplikacja-webowa-do-rezerwacji/blob/main/Zasoby/NoSQL%20PZPP.png)
 ***
 
 ### Projekt strony
